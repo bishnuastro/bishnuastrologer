@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र - तपाईंको जीवनका हरेक समस्याको समाधानका लागि विश्वसनीय गन्तव्य!">
+    <meta name="keywords" content="ज्योतिष, वास्तु, परामर्श, कुण्डली, जन्मपत्रिका, महादशा, अंक ज्योतिष, शुभ समय, उपाय">
+    <meta name="author" content="बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र">
+    <title>बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #311B92;
+            --secondary-color: #FFC107;
+            --accent-color: #7C4DFF;
+            --light-color: #F5F5F5;
+            --dark-color: #212121;
+            --text-color: #333333;
+            --light-text-color: #FFFFFF;
+            --heading-font: 'Poppins', sans-serif;
+            --body-font: 'Noto Sans Devanagari', sans-serif;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--body-font);
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+            background-color: rgba(49, 27, 146, 0.95);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--light-text-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            color: var(--secondary-color);
+            font-size: 1.8rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: var(--light-text-color);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary-color);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary-color);
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light-text-color);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin-top: 70px;
+            background: linear-gradient(rgba(49, 27, 146, 0.7), rgba(49, 27, 146, 0.8)), url('https://i.ibb.co/b5nNtmxy/66614024-2140848176037353-7304020451569696768-n.webp') center/cover no-repeat;
+            background-attachment: fixed;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: var(--light-text-color);
+            padding: 20px;
+            max-width: 800px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-content h1 {
+            font-family: var(--heading-font);
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: slideDown 1s ease;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            animation: slideUp 1s ease 0.3s;
+            animation-fill-mode: both;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            animation: slideUp 1s ease 0.6s;
+            animation-fill-mode: both;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            z-index: -1;
+            transition: transform 0.5s;
+            transform: scaleX(0);
+            transform-origin: right;
+        }
+
+        .btn:hover:before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .btn:hover {
+            background-color: #FFD54F;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 193, 7, 0.6);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--light-text-color);
+            border: 2px solid var(--secondary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-family: var(--heading-font);
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            margin: 15px auto 0;
+        }
+
+        /* About Section */
+        .about-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+        }
+
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-image-container {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            border: 6px solid var(--secondary-color);
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .about-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .about-image:hover {
+            transform: scale(1.05);
+        }
+
+        .about-text {
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .about-text h3 {
+            font-family: var(--heading-font);
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .about-text h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .about-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .about-details p {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background-color: rgba(124, 77, 255, 0.1);
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .about-details p:hover {
+            background-color: rgba(124, 77, 255, 0.2);
+            transform: translateX(5px);
+        }
+
+        .about-details p i {
+            color: var(--accent-color);
+            margin-right: 10px;
+            font-size: 1.2rem;
+            width: 20px;
+        }
+
+        .about-details p b {
+            margin-right: 5px;
+            color: var(--primary-color);
+        }
+
+        .about-text p:last-child {
+            margin-top: 20px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            padding: 15px;
+            background-color: rgba(255, 193, 7, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        /* Services Section */
+        .services-section {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+            position: relative;
+        }
+
+        .services-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsIDI1NSwgMjU1LCAwLjAzKSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+            opacity: 0.5;
+            z-index: -1;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            z-index: -1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+            transition: var(--transition);
+            box-shadow: 0 10px 20px rgba(124, 77, 255, 0.3);
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 15px 30px rgba(124, 77, 255, 0.5);
+        }
+
+        .service-icon i {
+            font-size: 2.5rem;
+            color: var(--light-text-color);
+            transition: var(--transition);
+        }
+
+        .service-card h4 {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--accent-color);
+            opacity: 0.1;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .testimonial-content {
+            margin-bottom: 20px;
+            font-style: italic;
+            color: #444;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+            flex-grow: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            margin-top: auto;
+        }
+
+        .testimonial-author h5 {
+            font-family: var(--heading-font);
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+        }
+
+        .payment-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .payment-form {
+            text-align: center;
+        }
+
+        .payment-form label {
+            display: block;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .payment-form select {
+            width: 100%;
+            padding: 15px;
+            font-size: 1rem;
+            border-radius: 10px;
+            border: 1px solid #DDD;
+            margin-bottom: 30px;
+            background-color: #fff;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .payment-form select:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 5px 15px rgba(124, 77, 255, 0.2);
+        }
+
+        .payment-details {
+            display: none;
+            margin-top: 30px;
+            padding: 25px;
+            background-color: var(--light-color);
+            border-radius: 15px;
+            text-align: left;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        .payment-details h3 {
+            font-family: var(--heading-font);
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        .payment-details p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .payment-details img {
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .payment-details img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(rgba(49, 27, 146, 0.9), rgba(49, 27, 146, 0.9)), url('https://i.ibb.co/b5nNtmxy/66614024-2140848176037353-7304020451569696768-n.webp') center/cover no-repeat;
+            background-attachment: fixed;
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .contact-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 193, 7, 0.2) 0%, rgba(49, 27, 146, 0) 70%);
+            z-index: 1;
+        }
+
+        .contact-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-section h2 {
+            font-family: var(--heading-font);
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .contact-section p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-button {
+            display: inline-block;
+            padding: 15px 25px;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(255, 193, 7, 0.4);
+            font-size: 1rem;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            width: 100%;
+            text-align: center;
+        }
+
+        .contact-button::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s;
+            z-index: -1;
+        }
+
+        .contact-button:hover::before {
+            left: 0;
+        }
+
+        .contact-button:hover {
+            background-color: #FFD54F;
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(255, 193, 7, 0.6);
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            padding: 80px 0;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--light-text-color);
+            padding: 20px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #4527A0, #6200EA);
+        }
+
+        .faq-question i {
+            transition: var(--transition);
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            background-color: var(--light-color);
+            transition: max-height 0.5s ease, padding 0.5s ease;
+        }
+
+        .faq-answer p {
+            padding: 20px 0;
+            line-height: 1.6;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 20px;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--dark-color) 0%, #424242 100%);
+            color: var(--light-text-color);
+            padding: 60px 0 20px;
+            position: relative;
+        }
+
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-column p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #BBB;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--light-text-color);
+            border-radius: 50%;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .social-links a::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--secondary-color);
+            transform: scale(0);
+            transition: transform 0.5s;
+            z-index: -1;
+            border-radius: 50%;
+        }
+
+        .social-links a:hover::before {
+            transform: scale(1);
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #BBB;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: var(--primary-color);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+                z-index: 1000;
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 0;
+                margin-bottom: 15px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-section h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .payment-container {
+                padding: 20px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image-container {
+                width: 220px;
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-star"></i>
+                बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र
+            </a>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home">होमपेज</a></li>
+                    <li><a href="#about">हाम्रो बारेमा</a></li>
+                    <li><a href="#services">सेवाहरू</a></li>
+                    <li><a href="#testimonials">समीक्षाहरू</a></li>
+                    <li><a href="#payment">भुक्तानी</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">सम्पर्क</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र</h1>
+            <p>तपाईंको जीवनका हरेक समस्याको समाधानका लागि विश्वसनीय गन्तव्य!</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn">हाम्रा सेवाहरू हेर्नुहोस्</a>
+                <a href="#contact" class="btn btn-outline">अहिले नै सम्पर्क गर्नुहोस्</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">हाम्रो बारेमा</h2>
+            <div class="about-content">
+                <div class="about-image-container">
+                    <img src="https://i.ibb.co/tMSWGwxh/IMG-20250816-WA0001.jpg" alt="ज्योतिष बिष्णु प्रसाद पौडेल" class="about-image">
+                </div>
+                <div class="about-text">
+                    <h3>ज्योतिष बिष्णु प्रसाद पौडेल</h3>
+                    <div class="about-details">
+                        <p><i class="fas fa-user"></i> <b>पिताको नाम:</b> श्री गुणानिधि पौडेल</p>
+                        <p><i class="fas fa-female"></i> <b>माताको नाम:</b> श्रीमती गिता पौडेल</p>
+                        <p><i class="fas fa-calendar-alt"></i> <b>जन्म मिति:</b> २०५९ साल चैत्र २४ गते</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <b>ठेगाना:</b> शितगंगा नगरपालिका-४, जसरामे, अर्घाखाँची</p>
+                        <p><i class="fas fa-graduation-cap"></i> <b>अध्ययन:</b> ज्योतिष तथा वास्तु एवम कर्मकाण्ड</p>
+                        <p><i class="fas fa-phone"></i> <b>सम्पर्क नम्बर:</b> ९७४५४२२०२३</p>
+                        <p><i class="fas fa-envelope"></i> <b>ईमेल:</b> <a href="mailto:bishnupoudel897@gmail.com" style="color: var(--accent-color);">bishnupoudel897@gmail.com</a></p>
+                    </div>
+                    <p>ज्योतिष बिष्णु प्रसाद पौडेल विगत १० वर्षदेखि ज्योतिष तथा वास्तु परामर्श क्षेत्रमा सक्रिय हुनुहुन्छ। उहाँले आफ्नो गहन अध्ययन र अनुभवको आधारमा हजारौं मानिसहरूलाई सही मार्गनिर्देशन गर्नुभएको छ। उहाँ जन्मकुण्डली विश्लेषण, वास्तु दोष निवारण, विवाह, करियर, स्वास्थ्य, र आर्थिक समस्याहरूको समाधानमा विशेष दक्षता राख्नुहुन्छ। उहाँको लक्ष्य ज्योतिष विज्ञानलाई आधुनिक जीवनशैली र प्रविधिसँग जोडेर मानिसहरूको जीवनलाई सहज र सफल बनाउनु हो।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">हाम्रा सेवाहरू</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star-of-life"></i>
+                    </div>
+                    <h4>ज्योतिषीय परामर्श</h4>
+                    <p>हामी तपाईंको जन्मकुण्डली, ग्रह-दशा र नक्षत्रको विस्तृत अध्ययन गरी तपाईंको जीवनका हरेक पक्ष (करियर, स्वास्थ्य, विवाह, आर्थिक) का लागि सटीक भविष्यवाणी र समाधान दिन्छौं।</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <h4>वास्तु परामर्श</h4>
+                    <p>घर, कार्यालय, वा कुनै पनि स्थानको वास्तुशास्त्र अनुसार विश्लेषण गरी सकारात्मक ऊर्जा प्रवाह गर्न र सुख-शान्ति बढाउनका लागि उचित मार्गदर्शन प्रदान गर्छौं।</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h4>जन्मपत्रिका (चिना) निर्माण</h4>
+                    <p>सटीक गणित र ज्योतिषीय सिद्धान्तको आधारमा तपाईंको जन्मपत्रिका (चिना) निर्माण र त्यसको गहन विश्लेषण गरेर भविष्यको मार्गदर्शन गर्छौं।</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h4>अंक ज्योतिष गणना</h4>
+                    <p>तपाईंको नाम र जन्म मितिको आधारमा अंक ज्योतिष गणना गरी तपाईंको व्यक्तित्व, भाग्य र भविष्यबारे जानकारी प्रदान गर्छौं।</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h4>महादशा पत्ता लगाउने</h4>
+                    <p>कुन ग्रहको महादशा चलिरहेको छ, त्यसको प्रभाव के हुन्छ र त्यसलाई कसरी सुधार्ने भन्ने बारेमा सही जानकारी दिन्छौं।</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h4>शुभ समय र उपाय</h4>
+                    <p>विवाह, गृह प्रवेश, व्यापार सुरु, वा अन्य कुनै शुभ कार्यका लागि शुभ समय (मुहूर्त) र त्यसका उपायहरू प्रदान गर्छौं।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title">ग्राहकका अनुभव</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Thankyou so much guru 🙏 ekdamai helpful thiyo session sabai kura haru ekdam accurate vandinu vayo mero nature pani j ho exactly tehi vandinu vayo future ma sallah linu paryo Vani hjur sanga nai contact garni xu ani aru lai pani recommend garna paryo vani hjur kai name nai recommend garni xu ! first time ma nai ekdam satisfied vaye 😊"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- shanta_mainali2058</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "Thankyou so much for the wonderful astrology experience. It's been an honor and a privilege talking with you, Sir. Your insights were spot on!! So blessed to be a part of this giveaway. And whatever you told me was 100% accurate to my situation and was very helpful. I really felt positive listening to you and all my confusions are clear now. I will follow your guidance in the future. I am really satisfied with the session. Hope to contact you soon:))"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- rabina_rajbhandari_</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "ज्योतिष बिष्णु सरको परामर्शले म गुल्मीबाट धेरै सन्तुष्ट छु। मेरो आर्थिक र पारिवारिक समस्याको सही समाधान पाउनुभयो। उहाँको अनुभव प्रशंसनीय छ।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- प्रकाश अधिकारी, गुल्मी</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "कपिलवस्तुबाटै अनलाइन परामर्श लिएको थिएँ। मेरो करियरका लागि उहाँले दिनुभएको सल्लाह एकदमै फलदायी रह्यो। उहाँको भविष्यवाणी एकदमै सटीक छ।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- कृष्ण लम्साल, कपिलवस्तु</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "बिष्णु सरको ज्योतिषीय परामर्शले मेरो करियरको समस्या समाधान भयो। उहाँको सुझाव र विश्लेषण एकदमै सटीक लाग्यो। धेरै धेरै धन्यवाद!"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- सुमन शर्मा, काठमाडौं</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "The Vastu consultation for my new home was incredibly helpful. The positive energy is noticeable and I feel much more peaceful. Highly recommended!"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- Ramesh Gurung, Pokhara</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "My Janmapatrika analysis was so detailed and accurate. Bishnu sir explained everything clearly and gave practical solutions. Truly a trusted expert."
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- Aakriti Thapa, Biratnagar</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "ज्योतिष बिष्णु सरसँग परामर्श गरेपछि मेरो पारिवारिक समस्या समाधान भयो। उहाँको सल्लाहले मेरो जीवनमा ठूलो सकारात्मक परिवर्तन ल्यायो।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- नवराज भट्टराई, बुटवल</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "He is a very knowledgeable and experienced astrologer. His predictions were spot on and his remedies were simple and effective. Thank you for your guidance!"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- Susan KC, London</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "जन्मकुण्डली र महादशाबारे उहाँले दिनुभएको जानकारीले मलाई भविष्यको योजना बनाउन धेरै मद्दत गर्यो। उहाँको सेवा उत्कृष्ट छ।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- गणेश दाहाल, चितवन</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "I was facing some health issues and after the consultation, I felt a new sense of hope and direction. The advice on gemstones and rituals was very effective."
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- Jessica Rai, Hong Kong</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "बिष्णु सरको वास्तु परामर्शले मेरो व्यापारमा राम्रो प्रगति भइरहेको छ। उहाँको सल्लाह अनुसार कार्यालयको व्यवस्थापन गर्दा सकारात्मक परिणाम देखियो।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- राजु श्रेष्ठ, धरान</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "The online appointment was very convenient. I received professional and personalized advice from the comfort of my home. Excellent service!"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- David Miller, USA</h5>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "म मेरो आर्थिक समस्यालाई लिएर चिन्तित थिएँ, तर बिष्णु सरको परामर्शले मलाई सही बाटो देखाउनुभयो। अब मेरो जीवनमा नयाँ आशा पलाएको छ।"
+                    </div>
+                    <div class="testimonial-author">
+                        <h5>- सरिता घिमिरे, पोखरा</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section id="payment" class="section payment-section">
+        <div class="container">
+            <h2 class="section-title">भुक्तानी गर्नुहोस</h2>
+            <div class="payment-container">
+                <div class="payment-form">
+                    <label for="payment-method">भुक्तानी विधि छान्नुहोस्:</label>
+                    <select id="payment-method">
+                        <option value="">-- भुक्तानी विधि --</option>
+                        <option value="eSewa">eSewa</option>
+                        <option value="Bank">Bank</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <div id="esewa-qr" class="payment-details">
+                        <h3>eSewa भुक्तानी</h3>
+                        <p>eSewa मा भुक्तानी गर्न तलको QR कोड स्क्यान गर्नुहोस्:</p>
+                        <img src="https://i.postimg.cc/NLpCvnNX/IMG-20250831-082130.png" alt="eSewa QR Code" />
+                    </div>
+
+                    <div id="bank-details" class="payment-details">
+                        <h3>बैंक भुक्तानी</h3>
+                        <p>बैंकमा भुक्तानी गर्न तलको विवरण प्रयोग गर्नुहोस्:</p>
+                        <img src="https://i.postimg.cc/f3nBvQbG/Messenger-creation-D6150103-E106-474-C-A220-3-E6228-B02291.jpg" alt="Bank Payment Details" />
+                    </div>
+                    
+                    <div id="other-details" class="payment-details">
+                        <h3>भुक्तानी विवरण</h3>
+                        <p><i class="fas fa-mobile-alt"></i> <b>eSewa ID:</b> 9745422023</p>
+                        <p><i class="fas fa-university"></i> <b>Bank:</b> Agricultural Development Bank Limited</p>
+                        <p><i class="fas fa-credit-card"></i> <b>Account Number:</b> 0416205623156011</p>
+                        <p><i class="fas fa-user"></i> <b>Account Holder:</b> BISHNU PRASAD CHUNDALI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">बारम्बार सोधिने प्रश्नहरू</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>ज्योतिष परामर्श कसरी लिन सकिन्छ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ज्योतिष परामर्श लिनका लागि तपाईंले हामीलाई फोन नम्बर ९७४५४२२०२३ मा कल गर्न सक्नुहुन्छ वा हाम्रो वेबसाइटमा भएको "BOOK AN APPOINTMENT" बटनमा क्लिक गरी अनलाइन अपोइन्टमेन्ट लिन सक्नुहुन्छ।</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>जन्मकुण्डली बनाउन के-के जानकारी आवश्यक पर्छ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>जन्मकुण्डली बनाउनका लागि तपाईंको सम्पूर्ण जन्म मिति, जन्म समय र जन्म भएको ठाउँको सही जानकारी आवश्यक पर्छ। यी जानकारीको आधारमा मात्र सटीक जन्मकुण्डली बनाउन सकिन्छ।</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>वास्तु परामर्श के हो?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>वास्तु परामर्श भनेको घर, कार्यालय, पसल, फ्याक्ट्री आदि निर्माण गर्दा वा व्यवस्थापन गर्दा वास्तुशास्त्रको सिद्धान्त अनुसार गर्नुपर्ने नियमहरूको बारेमा मार्गदर्शन गर्ने प्रक्रिया हो। यसले सकारात्मक ऊर्जाको प्रवाह बढाउँछ र सुख-समृद्धि ल्याउँछ।</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>अनलाइन परामर्श कसरी लिन सकिन्छ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>अनलाइन परामर्श लिनका लागि तपाईंले हाम्रो वेबसाइटमा भएको "BOOK AN APPOINTMENT" बटनमा क्लिक गरी आफ्नो समय तय गर्न सक्नुहुन्छ। त्यसपछि हामी तपाईंलाई भिडियो कल, फोन कल वा च्याट मार्फत परामर्श प्रदान गर्नेछौं।</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>भुक्तानी कसरी गर्न सकिन्छ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>तपाईंले हामीलाई eSewa, बैंक ट्रान्स्फर, वा अन्य डिजिटल भुक्तानी विधिहरू मार्फत भुक्तानी गर्न सक्नुहुन्छ। भुक्तानी गर्नका लागि हाम्रो वेबसाइटको "भुक्तानी" सेक्सनमा गएर विस्तृत जानकारी प्राप्त गर्न सक्नुहुन्छ।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>अब छुनुहोस् आफ्नो भाग्य!</h2>
+            <p>तपाईंका सबै समस्याहरूको समाधान यहाँ उपलब्ध छ। आजै सम्पर्क गर्नुहोस् र सुनिश्चित भविष्य बनाउनुहोस्।</p>
+            <div class="contact-grid">
+                <a href="https://tasty-amethyst-sgncc0fyun.edgeone.app/" class="contact-button">निशुल्क अंक ज्योतिष गणना गर्नुहोस</a>
+                <a href="https://good-red-dwbr9hlbi5.edgeone.app/" class="contact-button">चलिरहेको महादशाहरु पत्ता लगाउनुहोस</a>
+                <a href="https://oral-violet-aym8dt3ysx.edgeone.app/" class="contact-button">घरको वास्तु गणना गर्नुहोस</a>
+                <a href="https://zestful-pink-akdzudnip8.edgeone.app/" class="contact-button">चिना बनाउनुहोस्</a>
+                <a href="https://effective-aqua-tbiqzm2woc.edgeone.app/" class="contact-button">BOOK AN APPOINTMENT</a>
+                <a href="tel:+9779745422023" class="contact-button">सिधै सम्पर्क गर्नुहोस्: ९७४५४२२०२३</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>बिष्णु ज्योतिष केन्द्र</h3>
+                    <p>तपाईको जीवनका हरेक समस्याको समाधानका लागि विश्वसनीय गन्तव्य! हामी ज्योतिष र वास्तु परामर्श मार्फत तपाईंको जीवनलाई सहज र सफल बनाउन मद्दत गर्दछौं।</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/astrologybishnu" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/bishnusharma927?igsh=YzljYTk1ODg3Zg==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@%E0%A4%AE%E0%A4%A8%E0%A4%9B%E0%A5%81%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A4%A5%E0%A4%BE-%E0%A4%9E%E0%A4%AD" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://tiktok.com/@astrologerbishnu0" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>द्रुत सम्पर्क</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> होमपेज</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> हाम्रो बारेमा</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> सेवाहरू</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> समीक्षाहरू</a></li>
+                        <li><a href="#payment"><i class="fas fa-chevron-right"></i> भुक्तानी</a></li>
+                        <li><a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> सम्पर्क</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>हाम्रा सेवाहरू</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> ज्योतिषीय परामर्श</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> वास्तु परामर्श</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> जन्मपत्रिका निर्माण</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> अंक ज्योतिष गणना</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> महादशा पत्ता लगाउने</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> शुभ समय र उपाय</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>सम्पर्क जानकारी</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+9779745422023"><i class="fas fa-phone"></i> ९७४५४२२०२३</a></li>
+                        <li><a href="mailto:bishnupoudel897@gmail.com"><i class="fas fa-envelope"></i> bishnupoudel897@gmail.com</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> शितगंगा नगरपालिका-४, जसरामे, अर्घाखाँची</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> समय: सोमबार - शनिबार (९:०० - ६:००)</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; २०२५ बिष्णु ज्योतिष तथा वास्तु परामर्श केन्द्र। सर्वाधिकार सुरक्षित।</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Payment Method Selection
+        const paymentMethod = document.getElementById('payment-method');
+        const esewaQr = document.getElementById('esewa-qr');
+        const bankDetails = document.getElementById('bank-details');
+        const otherDetails = document.getElementById('other-details');
+
+        paymentMethod.addEventListener('change', function() {
+            esewaQr.style.display = 'none';
+            bankDetails.style.display = 'none';
+            otherDetails.style.display = 'none';
+
+            if (this.value === 'eSewa') {
+                esewaQr.style.display = 'block';
+            } else if (this.value === 'Bank') {
+                bankDetails.style.display = 'block';
+            } else if (this.value === 'Other') {
+                otherDetails.style.display = 'block';
+            }
+        });
+        
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                // Close all other items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+        
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = 0;
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
